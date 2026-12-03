@@ -1,0 +1,12 @@
+{
+  "name": "gemini-stats-sidebar",
+  "displayName": "Gemini Stats Sidebar",
+  "version": "1.0.0",
+  "description": "Local activity heatmap, streaks, and daily token breakdown by model across Antigravity and Gemini CLI, styled in Antigravity blue.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Open my Stats sidebar panel to see my activity heatmap and token usage",
+    "Show my token breakdown by model over the last 30 days",
+    "Summarize my Antigravity and Gemini CLI streaks and busiest day"
+  ]
+}

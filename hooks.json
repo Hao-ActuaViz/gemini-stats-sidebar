@@ -1,0 +1,11 @@
+{
+  "gemini-stats-refresh": {
+    "Stop": [
+      {
+        "type": "command",
+        "command": "./scripts/hook_stop.sh",
+        "timeout": 5
+      }
+    ]
+  }
+}

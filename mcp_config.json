@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "gemini_stats": {
+      "command": "bash",
+      "args": [
+        "${PLUGIN_ROOT}/bin/stats-server",
+        "--plugin-root=${PLUGIN_ROOT}",
+        "--data-dir=${PLUGIN_DATA}"
+      ]
+    }
+  }
+}
