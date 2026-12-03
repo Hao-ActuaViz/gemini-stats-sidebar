@@ -1,0 +1,5 @@
+description = "Open or summarize your Antigravity & Gemini CLI activity heatmap and token usage stats"
+prompt = """
+Call the `open_stats` MCP tool from `gemini_stats` (passing any requested tab or range from "{{args}}", or `{}` by default) and present a concise summary of sessions, messages, total tokens, streaks, and top models.
+Also mention that running `gemini-stats --watch` in a split terminal or tmux pane shows a live interactive Antigravity-blue terminal sidebar.
+"""

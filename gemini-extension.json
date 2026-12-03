@@ -1,0 +1,14 @@
+{
+  "name": "gemini-stats-sidebar",
+  "version": "1.0.0",
+  "description": "Local activity heatmap, streaks, and daily token breakdown by model across Antigravity and Gemini CLI.",
+  "mcpServers": {
+    "gemini_stats": {
+      "command": "node",
+      "args": [
+        "${extensionPath}/dist/mcp-server.mjs",
+        "--plugin-root=${extensionPath}"
+      ]
+    }
+  }
+}

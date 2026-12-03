@@ -1,0 +1,25 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+ROOT_DIR="$(cd "${SCRIPT_DIR}/.." && pwd)"
+
+find_node() {
+  for cand in \
+    "$(command -v node 2>/dev/null || true)" \
+    "$(command -v agy-node 2>/dev/null || true)" \
+    "/opt/homebrew/bin/node" \
+    "/usr/local/bin/node" \
+    "${HOME}/Library/Application Support/Antigravity/bin/agy-node"
+  do
+    if [ -n "${cand}" ] && [ -x "${cand}" ]; then
+      echo "${cand}"
+      return 0
+    fi
+  done
+  echo "node binary not found" >&2
+  return 1
+}
+
+NODE_BIN="$(find_node)"
+exec "${NODE_BIN}" "${ROOT_DIR}/dist/mcp-server.mjs" "$@"
